@@ -7,6 +7,34 @@ update window and on [betterpdf.co/changelog](https://betterpdf.co/changelog/).
 
 This file is generated from the release notes of each version. Please do not edit it by hand.
 
+## [1.1.1] - 2026-11-30
+
+### Added
+
+- **Tables while reading.** In Read, a small table button appears beside each table Better PDF finds on the page. Click it to see the table, copy it as text or HTML, or save it as Excel or CSV. View › Show Table Badges (⌥⌘T) turns the buttons on and off.
+- With **Better PDF Pro**: Export All Tables saves every table in the document in one workbook, a sheet each; the arrows in the panel move from table to table; a table saves as Word.
+- **Fields (Beta)**, with Better PDF Pro: turn on Settings › General › Find fields to read the labels and values on a page, such as an invoice number and its date. Form fields are exact; other values are read from where the text sits, and a value on two lines shows its first line only.
+
+### Changed
+
+- **Missing fonts in Edit.** When the PDF's own copy of a font lacks a letter you type, Better PDF now uses the same font from your Mac at the same weight, so a bold line stays bold. If your Mac does not have it, the status bar line opens a card that says which letter is missing and why, with **Download** to get the free font from Google Fonts (only when you press it; only the font's name is sent), **Add font file…** and **Find online**. A downloaded font is kept for Better PDF and the line goes back to its own font.
+- **Export As** is one list of formats in the File menu and in More (the ⋯ button): Word document, Excel workbook, CSV, Markdown, Plain text and Images. ⇧⌘E opens PDF to Word. The separate PDF to Word…, Export Tables as CSV… and Export Tables as Excel… items are gone.
+- The convert bar's **Pages** pop-up adds **This page**, which converts only the page in front and follows you to another page. All and Range are still there.
+- Clicking a document tab with the middle mouse button (pressing the scroll wheel) closes it, as in a web browser. Home stays open.
+
+### Fixed
+
+- Better PDF no longer quits unexpectedly while you scroll or resize a scanned document whose text has been recognised. Before, it could quit again each time it reopened that document.
+- If Better PDF quits unexpectedly, the next launch no longer reopens last time's windows by itself, so a document that caused the problem cannot cause it again at every launch. Home says what happened and has **Reopen Windows** to bring them back, and **Save Diagnostics…** to save a zip with the crash report that you can send us.
+- Opening a PDF from Finder while Better PDF is closed no longer adds an extra window showing only Home each time. A window from last time whose documents are already open, have moved or cannot be opened is not brought back empty.
+- PDF to Word's preview, and Excel, CSV and Markdown, kept only the first few rows of a dense table with ruled lines, such as a grid of ticks and crosses, and wrapped its text one word per line. They now keep every row and every column, and the preview draws the table at the page's own type size, growing the page to show all of it.
+- In tables whose rows are drawn with short lines, cells next to each other on some rows were joined into one, in Word too. Each cell now stays in its own column.
+- In PDF to Word's Split and Result, zooming (pinch, the + and − buttons, the zoom menu, View › Zoom In and Zoom Out, ⌘ and scroll) changed the number at the bottom but not the pages. Both pages now zoom together, between the fitted size and 800%, and scroll when bigger than the window.
+- When you right-click selected text, Highlight, Underline, Strikethrough, Add Note, Copy, Look Up, Search and Redact now always act on the text that was selected when the menu opened, in Read and in Annotate. Before, choosing one of them could do nothing if the selection had gone by then.
+- In the menu you get by right-clicking a page, the shortcut at the right of a row (such as ⌘C or ⇧⌘X) stays readable while the pointer is on the row. Before, it disappeared under the highlight.
+- Better PDF no longer quits when the pointer rests on selected text just as macOS shows or hides its small button over the selection. The quit came from a fault inside macOS; Better PDF now carries on, and the button simply does not appear that time.
+- In Edit mode, typing a character the PDF's embedded font keeps in its list but has no drawing for (often a digit in a bold font) left a blank space with no explanation. Better PDF now treats that character as missing: the line moves to another weight of the same font from the document, or to the closest font on your Mac, and the status bar says which character caused it. A bold line also no longer takes a regular weight's place as if it were the same font when the document names both the same.
+
 ## [1.1.0] - 2026-11-21
 
 ### Added
@@ -51,6 +79,7 @@ This file is generated from the release notes of each version. Please do not edi
 - Typing a page range in a tool bar no longer stops after the first character when the main button's title changes.
 - Pages: clicking a page thumbnail now selects it at once. It used to wait for the double-click delay.
 - Translations: each tool now has one name per language in the palette, the menus, the tool bar, Edit › Undo and the help pages (for example Crop in German and Japanese, Page Size in Italian and Hindi, Split in Hindi, Remove Blank Pages in French and Chinese). Chinese now says 调板 for palette, as macOS does.
+- Mac App Store edition: when the App Store does not answer, the Better PDF Pro card now says so and its button becomes Try Again. It used to stay grey on Loading.
 
 ## [1.0.4] - 2026-11-19
 
@@ -133,6 +162,7 @@ This file is generated from the release notes of each version. Please do not edi
 - Help › Diagnostics… gathers the log, crash reports and token status into a zip you can send. Nothing leaves your Mac on its own.
 - Better PDF checks for updates once a day. Turn it off in Settings › General.
 
+[1.1.1]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.1.1
 [1.1.0]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.1.0
 [1.0.4]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.0.4
 [1.0.3]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.0.3
