@@ -14,6 +14,11 @@ This file is generated from the release notes of each version. Please do not edi
 - **Document scanners.** Clicking a Wi-Fi scanner in Scan, such as an AirPrint printer with a scanner, could grey out its row for a moment and then do nothing. Better PDF now waits until the scanner says it is ready before it starts. If a scan still cannot start, a note under the scanner says why, with what to check. The first time you use a Wi-Fi scanner, macOS asks whether Better PDF may find devices on your local network.
 - **PDF to Word, tables.** A logo or other picture inside a table now stays in its cell instead of landing after the table. A top row with a logo on one side and an address on the other becomes two cells with no line between them. Lines stacked in a cell, such as labels with their values or a column of amounts, stay on separate lines and amounts stay right aligned, instead of being joined into one paragraph. The Word result shown before you save is now drawn from the document that is saved, so merged cells, shading, borders and pictures in cells look as they will in Word.
 
+### Build 11, 1 December 2026
+
+- **Wi-Fi scanners waking from sleep.** A Wi-Fi scanner that was asleep could drop off the network for a few seconds when a scan started, and Better PDF said the scanner went away even though it went on to scan the page. Better PDF now waits for the scanner to come back, says so under the scanner, and adds the page when it arrives.
+- **Local Network permission.** Better PDF now asks macOS for the Local Network permission as soon as a Wi-Fi scanner shows up in Scan, so macOS asks you and lists Better PDF in System Settings › Privacy & Security › Local Network. If the permission is off, the note under the scanner says so at once and has an Open Local Network Settings button.
+
 ## [1.1.1] - 2026-11-30
 
 ### Added
