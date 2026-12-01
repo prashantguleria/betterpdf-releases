@@ -7,6 +7,13 @@ update window and on [betterpdf.co/changelog](https://betterpdf.co/changelog/).
 
 This file is generated from the release notes of each version. Please do not edit it by hand.
 
+## [1.1.2] - 2026-12-01
+
+### Fixed
+
+- **Document scanners.** Clicking a Wi-Fi scanner in Scan, such as an AirPrint printer with a scanner, could grey out its row for a moment and then do nothing. Better PDF now waits until the scanner says it is ready before it starts. If a scan still cannot start, a note under the scanner says why, with what to check. The first time you use a Wi-Fi scanner, macOS asks whether Better PDF may find devices on your local network.
+- **PDF to Word, tables.** A logo or other picture inside a table now stays in its cell instead of landing after the table. A top row with a logo on one side and an address on the other becomes two cells with no line between them. Lines stacked in a cell, such as labels with their values or a column of amounts, stay on separate lines and amounts stay right aligned, instead of being joined into one paragraph. The Word result shown before you save is now drawn from the document that is saved, so merged cells, shading, borders and pictures in cells look as they will in Word.
+
 ## [1.1.1] - 2026-11-30
 
 ### Added
@@ -162,6 +169,7 @@ This file is generated from the release notes of each version. Please do not edi
 - Help › Diagnostics… gathers the log, crash reports and token status into a zip you can send. Nothing leaves your Mac on its own.
 - Better PDF checks for updates once a day. Turn it off in Settings › General.
 
+[1.1.2]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.1.2
 [1.1.1]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.1.1
 [1.1.0]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.1.0
 [1.0.4]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.0.4
