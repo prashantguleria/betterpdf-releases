@@ -7,6 +7,12 @@ update window and on [betterpdf.co/changelog](https://betterpdf.co/changelog/).
 
 This file is generated from the release notes of each version. Please do not edit it by hand.
 
+## [1.1.3] - 2026-12-16
+
+### Fixed
+
+- **One window when you open a PDF from Finder.** Opening a PDF from Finder, the Dock or another app while Better PDF was closed added one more window at every launch, because the PDF opened in a window of its own before last time's windows came back. It now waits for those windows and opens as a tab in the front one. If the PDF is already open, its tab is brought forward. If Better PDF quit unexpectedly last time, the PDF opens on its own and Home still offers Reopen Windows for the rest.
+
 ## [1.1.2] - 2026-12-01
 
 ### Fixed
@@ -174,6 +180,7 @@ This file is generated from the release notes of each version. Please do not edi
 - Help › Diagnostics… gathers the log, crash reports and token status into a zip you can send. Nothing leaves your Mac on its own.
 - Better PDF checks for updates once a day. Turn it off in Settings › General.
 
+[1.1.3]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.1.3
 [1.1.2]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.1.2
 [1.1.1]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.1.1
 [1.1.0]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.1.0
