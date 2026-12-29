@@ -27,6 +27,10 @@ This file is generated from the release notes of each version. Please do not edi
 - **Redaction removes text in fonts that report no height.** In such PDFs a redaction box drawn over the letters, but not down to the line they stand on, covered the text without removing it. The text under the box is now removed.
 - **Much less memory with long documents.** Scrolling through a long PDF kept a picture of every page the sidebar had shown, so a document of a thousand pages or more could take well over a gigabyte and keep it until its window closed. The sidebar now keeps pictures only for the pages on screen and a few either side, and brings the others back from the thumbnails saved on disk when you scroll back. Page pictures held in memory are capped in size and let go when your Mac needs memory, and the copy of the document used to draw thumbnails is let go after 30 seconds without use.
 
+### Build 14, 29 December 2026
+
+- **Headings set close together keep their tops.** Clicking a large heading whose lines sit tightly together could cut off the tops of its letters while you edited, and put the caret away from the end of the last word. The letters now show whole and the caret sits right after the last one.
+
 ## [1.1.3] - 2026-12-16
 
 ### Fixed
