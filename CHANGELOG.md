@@ -7,6 +7,26 @@ update window and on [betterpdf.co/changelog](https://betterpdf.co/changelog/).
 
 This file is generated from the release notes of each version. Please do not edit it by hand.
 
+## [1.1.4] - 2026-12-29
+
+### Fixed
+
+- **Clicking text in Edit no longer changes how it looks.** Opening a paragraph now leaves every letter where it was: the same font, the same spacing, the same gaps and the same line breaks. Before, some PDFs (bank statements, forms made in a word processor) switched to a different font when clicked, lost the wide gaps between fields, and wrapped onto the line below.
+- **The document's own font is used in more PDFs.** Fonts stored in the older compact form that statement and billing software writes, and fonts a word processor stores without a character table, are now read and used for editing, so the text no longer falls back to Helvetica.
+- **The outline and frame fit the text.** In PDFs whose fonts report no height, the hover outline was a thin strip under the text and the edit frame sat a line too low. Both now hug the letters.
+- **A normal, thin caret.** The caret in Edit was thick and taller than the line, and got worse as you zoomed in. It is now a thin bar the height of the letters at any zoom.
+- **The rupee sign stays a rupee sign.** Statements that draw ₹ with a special rupee font showed it as "C" once clicked. It now stays ₹ while editing and in the saved PDF, where search and copy also find it as ₹.
+- **Typing a letter the PDF's font does not have no longer changes the letters around it, when your Mac has the font.** The letters that were already on the page keep the PDF's own font, and only the new letter comes from the font on your Mac. Better PDF now also finds the fonts that come with Microsoft Office (Calibri, Cambria) when Office is installed. If the font is nowhere on your Mac, the line uses a font drawn to the same widths when you have one (Carlito for Calibri, Caladea for Cambria, Arimo or Liberation Sans for Arial), so words keep their places, and the closest match after that.
+- **Download in the missing-font card works for fonts that are not free.** Pressing Download for Calibri, Cambria, Arial, Helvetica, Times New Roman or Courier New used to end with "check your connection", because those fonts are not on Google Fonts. The card now says so plainly and offers the free font with the same letter widths instead (Carlito, Caladea, Arimo, Tinos, Cousine), so the words keep their places. A font that was just downloaded is now picked up at once.
+- **The card shows what the download is doing.** It stays open while the font downloads, says when it is done or why it failed, and lets you press Download again after a failure. If the font is not on Google Fonts at all, it says that and keeps Find online and Add font file.
+- **A single line grows as you type.** It widens to the right, up to the next text on its line or the page margin, before it wraps. In a paragraph, the line you type in and the lines after it wrap again in the normal way; the lines above stay as they were.
+- **Squeezed, stretched and raised text keeps its shape.** Text a PDF draws narrower or wider than normal, or a little above or below its line, stays exactly so when clicked and after saving.
+- **Older embedded fonts are used too.** PDFs from TeX and older software carry their fonts in the Type 1 form; Edit now draws and types with those fonts instead of a substitute.
+- **Hidden text stays hidden.** Clicking text that a page keeps invisible, such as the text layer of a scan, no longer makes it show.
+- **Text typed over a form line is its own block.** A value filled in over a line of underscores is picked on its own when you click it, not together with the labels around it.
+- **Redaction removes text in fonts that report no height.** In such PDFs a redaction box drawn over the letters, but not down to the line they stand on, covered the text without removing it. The text under the box is now removed.
+- **Much less memory with long documents.** Scrolling through a long PDF kept a picture of every page the sidebar had shown, so a document of a thousand pages or more could take well over a gigabyte and keep it until its window closed. The sidebar now keeps pictures only for the pages on screen and a few either side, and brings the others back from the thumbnails saved on disk when you scroll back. Page pictures held in memory are capped in size and let go when your Mac needs memory, and the copy of the document used to draw thumbnails is let go after 30 seconds without use.
+
 ## [1.1.3] - 2026-12-16
 
 ### Fixed
@@ -180,6 +200,7 @@ This file is generated from the release notes of each version. Please do not edi
 - Help › Diagnostics… gathers the log, crash reports and token status into a zip you can send. Nothing leaves your Mac on its own.
 - Better PDF checks for updates once a day. Turn it off in Settings › General.
 
+[1.1.4]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.1.4
 [1.1.3]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.1.3
 [1.1.2]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.1.2
 [1.1.1]: https://github.com/prashantguleria/betterpdf-releases/releases/tag/v1.1.1
